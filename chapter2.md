@@ -381,11 +381,11 @@ At least one of these sets $Q_i$, call it $I_1$, cannot be covered by any finite
 
 (c) if $x, y \in I_n$, then $\lVert x - y \rVert \leq \frac{\delta}{2^n}$.
 
-By (a) and theorem 2.39, there is a point $x^$ which lies in every $I_n$.
+By (a) and theorem 2.39, there is a point $x^*$ which lies in every $I_n$.
 
-Since $x^ \in I$, $x^ \in G_\alpha$ for some $\alpha$. Since $G_\alpha$ is open, there exists $r > 0$ such that $V_r(x^) \subseteq G_\alpha$.
+Since $x^* \in I$, $x^* \in G_\alpha$ for some $\alpha$. Since $G_\alpha$ is open, there exists $r > 0$ such that $V_r(x^*) \subseteq G_\alpha$.
 
-If $n$ is so large that $\frac{\delta}{2^n} < r$, then $I_n \subseteq V_r(x^) \subseteq G_\alpha$. Then $I_n$ is covered by a finite subcover (namely, $G_\alpha$), which contradicts (b).
+If $n$ is so large that $\frac{\delta}{2^n} < r$, then $I_n \subseteq V_r(x^*) \subseteq G_\alpha$. Then $I_n$ is covered by a finite subcover (namely, $G_\alpha$), which contradicts (b).
 
 
 
@@ -529,7 +529,7 @@ Consider the collection of neighborhoods centered on elements of $Y$ with ration
 
 $$\\{V_q(y): y \in Y, q \in \mathbb{Q}^+\\}$$
 
-Since $Y$ is countable and $\math{Q}$ is countable, this collection is countable by theorem 2.12.
+Since $Y$ is countable and $\mathbb{Q}$ is countable, this collection is countable by theorem 2.12.
 
 Let $x \in X$ and $x \in G$ for some open set $G \subseteq X$. Since $G$ is open, there exists $V_\delta(x) \subseteq G$ for some $\delta > 0$. 
 
@@ -565,7 +565,7 @@ If the process stops at $x_m$, then $d(p, q) < \delta$ for all $p, q \in X$. Eve
 
 Let $\delta = 1/n$ for each $n \in \mathbb{N}$. Then at each size, we select a finite number of center points, i.e. $x_1, ..., x_{m_n}, m_n \in \mathbb{N}$. The collection of center points
 
-$$E = \cup_{n \in \mathbb{N} \\{x_{1_n}, ..., x_{m_n} \\}$$ 
+$$E = \cup_{n \in \mathbb{N}} \\{x_{1_n}, ..., x_{m_n} \\}$$ 
 
 is a countable union of finite sets, so it is countable by theorem 2.12.
 
