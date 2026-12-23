@@ -22,11 +22,11 @@ Any relation with these three properties is called an equivalence relation.
 ### 2.4 Definition
 For any positive integer $n$, let $J_n$ be the set whose elements are the integers 1, 2, ..., $n$; let $\mathbb{N}$ be the set consisting of all positive integers. For For any set $A$, we say:
 
-(a) $A$ is finite if $A \tilde J_n$ for some $n$ (the empty set is also considered to be finite).
+(a) $A$ is finite if $A \sim J_n$ for some $n$ (the empty set is also considered to be finite).
 
 (b) $A$ is infinite if $A$ is not finite.
 
-(c) $A$ is countable if $A \tilde \mathbb{N}$.
+(c) $A$ is countable if $A \sim \mathbb{N}$.
 
 (d) $A$ is uncountable if $A$ is neither finite nor countable.
 
@@ -37,23 +37,28 @@ For any positive integer $n$, let $J_n$ be the set whose elements are the intege
 By a sequence, we mean a function defined on the set $\mathbb{N}$. If $f(n) = x_n$ for $n \in \mathbb{N}$, it is customary to denote the sequence $f$ by the symbol $\\{x_n\\}$.
 
 
-### 2.8 Theorem *Every infinite subset of a countable set $A$ is countable.*
+### 2.8 Theorem 
+Every infinite subset of a countable set $A$ is countable.
 
 
 ### 2.9 Definition
 Let $A$ and $\Sigma$ be sets, and suppose that with each element $\alpha$ of $A$ there is associated a subset of $\Sigma$ which we denote by $E_\alpha$.
 
 
-### 2.12 Theorem *Let $\\{E_n\\}, n = 1, 2, ...$ be a sequence of countable sets, and put $S = \cup_{n=1}^\infty E_n$. Then $S$ is countable.*
+### 2.12 Theorem 
+Let $\\{E_n\\}, n = 1, 2, ...$ be a sequence of countable sets, and put $S = \cup_{n=1}^\infty E_n$. Then $S$ is countable.
 
 
-### 2.13 Theorem *Let $A$ be a countable set, and let $B_n$ be the set of all n-tuples $(a_1, ..., a_n)$, where $a_k \in A, k = 1, ..., n$, and the elements $a_1, ..., a_n$ need not be distinct. Then $B_n$ is countable.*
+### 2.13 Theorem 
+Let $A$ be a countable set, and let $B_n$ be the set of all n-tuples $(a_1, ..., a_n)$, where $a_k \in A, k = 1, ..., n$, and the elements $a_1, ..., a_n$ need not be distinct. Then $B_n$ is countable.
 
 
-### Corollary *The set of all rational numbers is countable.*
+### Corollary 
+The set of all rational numbers is countable.
 
 
-### 2.14 Theorem *Let $A$ be the set of all sequences whose elements are the digits 0 and 1. This set $A$ is uncountable.*
+### 2.14 Theorem 
+Let $A$ be the set of all sequences whose elements are the digits 0 and 1. This set $A$ is uncountable.
 
 
 
@@ -104,10 +109,12 @@ Let $X$ be a metric space.
 (j) $E$ is dense in $X$ if every point of $X$ is a limit point of $E$, or a point of $E$ (or both).
 
 
-### 2.19 Theorem *Every neighborhood is an open set.*
+### 2.19 Theorem 
+Every neighborhood is an open set.
 
 
-### 2.20 Theorem *If $p$ is a limit point of a set $E$, then every neighborhood of $p$ contains infinitely many points of $E$.*
+### 2.20 Theorem 
+If $p$ is a limit point of a set $E$, then every neighborhood of $p$ contains infinitely many points of $E$.
 
 
 ### 2.22 Theorem
@@ -116,10 +123,12 @@ Let $\\{E_\alpha\\}$ be a finite or infinite collection of sets. Then
 $$(\bigcup_\alpha E_\alpha)^c = \bigcap_\alpha (E_\alpha)^c$$
 
 
-### 2.23 Theorem *A set $E$ is open if and only if its complement is closed.*
+### 2.23 Theorem 
+A set $E$ is open if and only if its complement is closed.
 
 
-### Corollary *A set $F$ is closed if and only if its complement is open.*
+### Corollary 
+A set $F$ is closed if and only if its complement is open.
 
 
 ### 2.24 Theorem
@@ -149,10 +158,12 @@ If $X$ is a metric space and $E \subseteq X$, then
 By (a) and (c), $\overline{E}$ is the smallest closed subset of $X$ that contains $E$.
 
 
-### 2.28 Theorem *Let $E$ be a nonempty set of real numbers which is bounded above. Let $y = \sup E$. Then $y \in \overline{E}$. Hence $y \in E$ if $E$ is closed.*
+### 2.28 Theorem 
+Let $E$ be a nonempty set of real numbers which is bounded above. Let $y = \sup E$. Then $y \in \overline{E}$. Hence $y \in E$ if $E$ is closed.
 
 
-### 2.30 Theorem *Suppose $Y \subset X$. A subset $E$ of $Y$ is open relative to $Y$ if and only if $E = Y \cap G$ for some open subset $G$ of $X$.*
+### 2.30 Theorem 
+Suppose $Y \subset X$. A subset $E$ of $Y$ is open relative to $Y$ if and only if $E = Y \cap G$ for some open subset $G$ of $X$.
 
 Proof:
 
@@ -169,7 +180,8 @@ By an open cover of a set $E$ in a metric space $X$ we mean a collection $\\{G_\
 A subset $K$ of a metric space $X$ is said to be compact if every open cover of $K$ contains a finite subcover.
 
 
-### 2.33 Theorem *Suppose $K \subseteq Y \subseteq X$. Then $K$ is compact relative to $X$ if and only if $K$ is compact relative to $Y$.*
+### 2.33 Theorem 
+Suppose $K \subseteq Y \subseteq X$. Then $K$ is compact relative to $X$ if and only if $K$ is compact relative to $Y$.
 
 Proof:
 
@@ -211,7 +223,8 @@ Thus $K$ is compact relative to $X$.
 
 
 
-### 2.34 Theorem *Compact subsets of metric spaces are closed.*
+### 2.34 Theorem 
+Compact subsets of metric spaces are closed.
 
 Proof:
 
@@ -237,7 +250,8 @@ Hence $V \subseteq K^c$, so $p$ is an interior point of $K^c$. Thus $K^c$ is ope
 
 
 
-### 2.35 Theorem *Closed subsets of compact sets are compact.*
+### 2.35 Theorem 
+Closed subsets of compact sets are compact.
 
 Proof:
 
@@ -253,7 +267,8 @@ If $F^c$ is a member of $\Phi$, we may remove it from $\Phi$ and still retain an
 
 
 
-### Corollary *If $F$ is closed and $K$ is compact, then $F \cap K$ is compact.*
+### Corollary 
+If $F$ is closed and $K$ is compact, then $F \cap K$ is compact.
 
 Proof:
 
@@ -263,7 +278,8 @@ Since $F \cap K \subseteq K$, theorem 2.35 shows that $F \cap K$ is compact.
 
 
 
-### 2.36 Theorem *If $\\{K_\alpha\\}$ is a collection of compact subsets of a metric space $X$ such that the intersection of every finite subcollection of $\\{K_\alpha\\}$ is nonempty, then $\cap K_\alpha$ is nonempty.*
+### 2.36 Theorem 
+If $\\{K_\alpha\\}$ is a collection of compact subsets of a metric space $X$ such that the intersection of every finite subcollection of $\\{K_\alpha\\}$ is nonempty, then $\cap K_\alpha$ is nonempty.
 
 Proof:
 
@@ -287,10 +303,12 @@ is empty, in contradiction to our hypothesis that the intersection of every fini
 
 
 
-### Corollary *If $\\{K_n\\}$ is a sequence of nonempty compact sets such that $K_{n+1} \subseteq K_n, n = 1, 2, ...$, then $\cap_{n=1}^\infty K_n$ is not empty.*
+### Corollary 
+If $\\{K_n\\}$ is a sequence of nonempty compact sets such that $K_{n+1} \subseteq K_n, n = 1, 2, ...$, then $\cap_{n=1}^\infty K_n$ is not empty.
 
 
-### 2.37 Theorem *If $E$ is an infinite subset of a compact set $K$, then $E$ has a limit point in $K$.*
+### 2.37 Theorem 
+If $E$ is an infinite subset of a compact set $K$, then $E$ has a limit point in $K$.
 
 Proof:
 
@@ -306,7 +324,8 @@ Then no finite subcollection can cover $E$ since $E$ is infinite. Thus no finite
 
 
 
-### 2.38 Theorem *If $\\{I_n\\}$ is a sequence of intervals in $\mathbb{R}$, such that $I_{n+1} \subseteq I_n, n = 1, 2, ...$, then $\cap_{n=1}^\infty I_n$ is not empty.*
+### 2.38 Theorem 
+If $\\{I_n\\}$ is a sequence of intervals in $\mathbb{R}$, such that $I_{n+1} \subseteq I_n, n = 1, 2, ...$, then $\cap_{n=1}^\infty I_n$ is not empty.
 
 Proof:
 
@@ -324,7 +343,8 @@ Since $a_m \leq x$, we see that $x \in I_m$ for $m = 1, 2, ...$
 
 
 
-### 2.39 Theorem *Let $k \in \mathbb{N}$. If $\\{I_n\\}$ is a sequence of k-cells such that $I_{n+1} \subseteq I_n, n = 1, 2, ...$, then $\cap_{n=1}^\infty I_n$ is not empty.*
+### 2.39 Theorem 
+Let $k \in \mathbb{N}$. If $\\{I_n\\}$ is a sequence of k-cells such that $I_{n+1} \subseteq I_n, n = 1, 2, ...$, then $\cap_{n=1}^\infty I_n$ is not empty.
 
 Proof:
 
@@ -338,7 +358,8 @@ Setting $y = (y_1, ..., y_k)$, we see that $y \in I_n$ for $n = 1, 2, ...$
 
 
 
-### 2.40 Theorem *Every k-cell is compact.*
+### 2.40 Theorem 
+Every k-cell is compact.
 
 Proof:
 
@@ -360,11 +381,11 @@ At least one of these sets $Q_i$, call it $I_1$, cannot be covered by any finite
 
 (c) if $x, y \in I_n$, then $\lVert x - y \rVert \leq \frac{\delta}{2^n}$.
 
-By (a) and theorem 2.39, there is a point $x^*$ which lies in every $I_n$.
+By (a) and theorem 2.39, there is a point $x^$ which lies in every $I_n$.
 
-Since $x^* \in I$, $x^* \in G_\alpha$ for some $\alpha$. Since $G_\alpha$ is open, there exists $r > 0$ such that $V_r(x^*) \subseteq G_\alpha$.
+Since $x^ \in I$, $x^ \in G_\alpha$ for some $\alpha$. Since $G_\alpha$ is open, there exists $r > 0$ such that $V_r(x^) \subseteq G_\alpha$.
 
-If $n$ is so large that $\frac{\delta}{2^n} < r$, then $I_n \subseteq V_r(x^*) \subseteq G_\alpha$. Then $I_n$ is covered by a finite subcover (namely, $G_\alpha$), which contradicts (b).
+If $n$ is so large that $\frac{\delta}{2^n} < r$, then $I_n \subseteq V_r(x^) \subseteq G_\alpha$. Then $I_n$ is covered by a finite subcover (namely, $G_\alpha$), which contradicts (b).
 
 
 
@@ -421,7 +442,8 @@ Thus $S$ has no limit point in $E$ which contradicts our hypothesis. Hence $E$ i
 
 
 
-### 2.42 Theorem (Weierstrass) *Every bounded infinite subset of $\mathbb{R}^k$ has a limit point in $\mathbb{R}^k$.*
+### 2.42 Theorem (Weierstrass) 
+Every bounded infinite subset of $\mathbb{R}^k$ has a limit point in $\mathbb{R}^k$.
 
 Proof:
 
@@ -437,6 +459,7 @@ Since $E$ is bounded, $E$ is a subset of a k-cell $I \subseteq \mathbb{R}^k$. By
 
 
 ### 11. For $x, y \in \mathbb{R}$, define $d_1(x, y) = (x - y)^2$, $d_2(x, y) = \sqrt{|x-y|}$, $d_3(x, y) = |x^2 - y^2|$, $d_4(x, y) = |x - 2y|$, $d_5(x, y) = \frac{|x-y|}{1 + |x-y|}$.
+
 
 
 ### 12. Let $K \subset \mathbb{R}$ consist of 0 and the numbers $1/n, n \in \mathbb{N}$. Prove that $K$ is compact directly from the definition (without using the Heine-Borel theorem).
