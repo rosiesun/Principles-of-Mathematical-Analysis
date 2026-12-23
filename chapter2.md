@@ -37,28 +37,23 @@ For any positive integer $n$, let $J_n$ be the set whose elements are the intege
 By a sequence, we mean a function defined on the set $\mathbb{N}$. If $f(n) = x_n$ for $n \in \mathbb{N}$, it is customary to denote the sequence $f$ by the symbol $\\{x_n\\}$.
 
 
-### 2.8 Theorem 
-Every infinite subset of a countable set $A$ is countable.
+### 2.8 Theorem *Every infinite subset of a countable set $A$ is countable.*
 
 
 ### 2.9 Definition
 Let $A$ and $\Sigma$ be sets, and suppose that with each element $\alpha$ of $A$ there is associated a subset of $\Sigma$ which we denote by $E_\alpha$.
 
 
-### 2.12 Theorem
-Let $\\{E_n\\}, n = 1, 2, ...$ be a sequence of countable sets, and put $S = \cup_{n=1}^\infty E_n$. Then $S$ is countable.
+### 2.12 Theorem *Let $\\{E_n\\}, n = 1, 2, ...$ be a sequence of countable sets, and put $S = \cup_{n=1}^\infty E_n$. Then $S$ is countable.*
 
 
-### 2.13 Theorem
-Let $A$ be a countable set, and let $B_n$ be the set of all n-tuples $(a_1, ..., a_n)$, where $a_k \in A, k = 1, ..., n$, and the elements $a_1, ..., a_n$ need not be distinct. Then $B_n$ is countable.
+### 2.13 Theorem *Let $A$ be a countable set, and let $B_n$ be the set of all n-tuples $(a_1, ..., a_n)$, where $a_k \in A, k = 1, ..., n$, and the elements $a_1, ..., a_n$ need not be distinct. Then $B_n$ is countable.*
 
 
-### Corollary
-The set of all rational numbers is countable.
+### Corollary *The set of all rational numbers is countable.*
 
 
-### 2.14 Theorem
-Let $A$ be the set of all sequences whose elements are the digits 0 and 1. This set $A$ is uncountable.
+### 2.14 Theorem *Let $A$ be the set of all sequences whose elements are the digits 0 and 1. This set $A$ is uncountable.*
 
 
 
@@ -109,10 +104,10 @@ Let $X$ be a metric space.
 (j) $E$ is dense in $X$ if every point of $X$ is a limit point of $E$, or a point of $E$ (or both).
 
 
-### 2.19 Theorem \textit{Every neighborhood is an open set.}
+### 2.19 Theorem *Every neighborhood is an open set.*
 
 
-### 2.20 Theorem \textit{If $p$ is a limit point of a set $E$, then every neighborhood of $p$ contains infinitely many points of $E$.}
+### 2.20 Theorem *If $p$ is a limit point of a set $E$, then every neighborhood of $p$ contains infinitely many points of $E$.*
 
 
 ### 2.22 Theorem
@@ -121,10 +116,10 @@ Let $\\{E_\alpha\\}$ be a finite or infinite collection of sets. Then
 $$(\bigcup_\alpha E_\alpha)^c = \bigcap_\alpha (E_\alpha)^c$$
 
 
-### 2.23 Theorem \textit{A set $E$ is open if and only if its complement is closed.}
+### 2.23 Theorem *A set $E$ is open if and only if its complement is closed.*
 
 
-### Corollary \textit{A set $F$ is closed if and only if its complement is open.}
+### Corollary *A set $F$ is closed if and only if its complement is open.*
 
 
 ### 2.24 Theorem
@@ -154,10 +149,10 @@ If $X$ is a metric space and $E \subseteq X$, then
 By (a) and (c), $\overline{E}$ is the smallest closed subset of $X$ that contains $E$.
 
 
-### 2.28 Theorem \textit{Let $E$ be a nonempty set of real numbers which is bounded above. Let $y = \sup E$. Then $y \in \overline{E}$. Hence $y \in E$ if $E$ is closed.}
+### 2.28 Theorem *Let $E$ be a nonempty set of real numbers which is bounded above. Let $y = \sup E$. Then $y \in \overline{E}$. Hence $y \in E$ if $E$ is closed.*
 
 
-### 2.30 Theorem \textit{Suppose $Y \subset X$. A subset $E$ of $Y$ is open relative to $Y$ if and only if $E = Y \cap G$ for some open subset $G$ of $X$.}
+### 2.30 Theorem *Suppose $Y \subset X$. A subset $E$ of $Y$ is open relative to $Y$ if and only if $E = Y \cap G$ for some open subset $G$ of $X$.*
 
 Proof:
 
@@ -174,7 +169,7 @@ By an open cover of a set $E$ in a metric space $X$ we mean a collection $\\{G_\
 A subset $K$ of a metric space $X$ is said to be compact if every open cover of $K$ contains a finite subcover.
 
 
-### 2.33 Theorem \textit{Suppose $K \subseteq Y \subseteq X$. Then $K$ is compact relative to $X$ if and only if $K$ is compact relative to $Y$.}
+### 2.33 Theorem *Suppose $K \subseteq Y \subseteq X$. Then $K$ is compact relative to $X$ if and only if $K$ is compact relative to $Y$.*
 
 Proof:
 
@@ -216,7 +211,7 @@ Thus $K$ is compact relative to $X$.
 
 
 
-### 2.34 Theorem \textit{Compact subsets of metric spaces are closed.}
+### 2.34 Theorem *Compact subsets of metric spaces are closed.*
 
 Proof:
 
@@ -242,7 +237,7 @@ Hence $V \subseteq K^c$, so $p$ is an interior point of $K^c$. Thus $K^c$ is ope
 
 
 
-### 2.35 Theorem \textit{Closed subsets of compact sets are compact.}
+### 2.35 Theorem *Closed subsets of compact sets are compact.*
 
 Proof:
 
@@ -258,7 +253,7 @@ If $F^c$ is a member of $\Phi$, we may remove it from $\Phi$ and still retain an
 
 
 
-### Corollary \textit{If $F$ is closed and $K$ is compact, then $F \cap K$ is compact.}
+### Corollary *If $F$ is closed and $K$ is compact, then $F \cap K$ is compact.*
 
 Proof:
 
@@ -268,7 +263,7 @@ Since $F \cap K \subseteq K$, theorem 2.35 shows that $F \cap K$ is compact.
 
 
 
-### 2.36 Theorem \textit{If $\\{K_\alpha\\}$ is a collection of compact subsets of a metric space $X$ such that the intersection of every finite subcollection of $\\{K_\alpha\\}$ is nonempty, then $\cap K_\alpha$ is nonempty.}
+### 2.36 Theorem *If $\\{K_\alpha\\}$ is a collection of compact subsets of a metric space $X$ such that the intersection of every finite subcollection of $\\{K_\alpha\\}$ is nonempty, then $\cap K_\alpha$ is nonempty.*
 
 Proof:
 
@@ -292,10 +287,10 @@ is empty, in contradiction to our hypothesis that the intersection of every fini
 
 
 
-### Corollary \textit{If $\\{K_n\\}$ is a sequence of nonempty compact sets such that $K_{n+1} \subseteq K_n, n = 1, 2, ...$, then $\cap_{n=1}^\infty K_n$ is not empty.}
+### Corollary *If $\\{K_n\\}$ is a sequence of nonempty compact sets such that $K_{n+1} \subseteq K_n, n = 1, 2, ...$, then $\cap_{n=1}^\infty K_n$ is not empty.*
 
 
-### 2.37 Theorem \textit{If $E$ is an infinite subset of a compact set $K$, then $E$ has a limit point in $K$.}
+### 2.37 Theorem *If $E$ is an infinite subset of a compact set $K$, then $E$ has a limit point in $K$.*
 
 Proof:
 
@@ -311,7 +306,7 @@ Then no finite subcollection can cover $E$ since $E$ is infinite. Thus no finite
 
 
 
-### 2.38 Theorem \textit{If $\\{I_n\\}$ is a sequence of intervals in $\mathbb{R}$, such that $I_{n+1} \subseteq I_n, n = 1, 2, ...$, then $\cap_{n=1}^\infty I_n$ is not empty.}
+### 2.38 Theorem *If $\\{I_n\\}$ is a sequence of intervals in $\mathbb{R}$, such that $I_{n+1} \subseteq I_n, n = 1, 2, ...$, then $\cap_{n=1}^\infty I_n$ is not empty.*
 
 Proof:
 
@@ -329,7 +324,7 @@ Since $a_m \leq x$, we see that $x \in I_m$ for $m = 1, 2, ...$
 
 
 
-### 2.39 Theorem \textit{Let $k \in \mathbb{N}$. If $\\{I_n\\}$ is a sequence of k-cells such that $I_{n+1} \subseteq I_n, n = 1, 2, ...$, then $\cap_{n=1}^\infty I_n$ is not empty.}
+### 2.39 Theorem *Let $k \in \mathbb{N}$. If $\\{I_n\\}$ is a sequence of k-cells such that $I_{n+1} \subseteq I_n, n = 1, 2, ...$, then $\cap_{n=1}^\infty I_n$ is not empty.*
 
 Proof:
 
@@ -343,7 +338,7 @@ Setting $y = (y_1, ..., y_k)$, we see that $y \in I_n$ for $n = 1, 2, ...$
 
 
 
-### 2.40 Theorem \textit{Every k-cell is compact.}
+### 2.40 Theorem *Every k-cell is compact.*
 
 Proof:
 
@@ -426,7 +421,7 @@ Thus $S$ has no limit point in $E$ which contradicts our hypothesis. Hence $E$ i
 
 
 
-### 2.42 Theorem (Weierstrass) \textit{Every bounded infinite subset of $\mathbb{R}^k$ has a limit point in $\mathbb{R}^k$.}
+### 2.42 Theorem (Weierstrass) *Every bounded infinite subset of $\mathbb{R}^k$ has a limit point in $\mathbb{R}^k$.*
 
 Proof:
 
@@ -460,20 +455,137 @@ Note that there are only finitely many points left ($1, \frac{1}{2}, ..., \frac{
 
 ### 16. Regard $\mathbb{Q}$, the set of all rational numbers, as a metric space, with $d(p, q) = |p - q|$. Let $E$ be the set of all $p \in \mathbb{Q}$ such that $2 < p^2 < 3$. Show that $E$ is closed and bounded in $\mathbb{Q}$, but that $E$ is not compact. Is $E$ open in $\mathbb{Q}$?
 
+$E$ is bounded since $|p| < \sqrt{3}$ for all $p \in E$.
+
+Suppose $q$ is a limit point of $E$. Then there is a sequence $\\{p_n\\}$ in $E$ that converges to $q$. Since $\sqrt{2} < |p_n| < \sqrt{3}$ for all $n \in \mathbb{N}$, $\sqrt{2} \leq |q| \leq \sqrt{3}$. (Otherwise we have a contradiction where infinitely many elements of the sequence are greater than $\sqrt{3}$ or less than $\sqrt{2}$.) Since $q \in \mathbb{Q}$, $q^2 \neq 2$ and $q^2 \neq 3$. We have $\sqrt{2} < |q| < \sqrt{3}$. Thus $q \in E$, and we conclude that $E$ is closed.
+
+Consider the open cover of $E$
+
+$$G_n = \\{p \in \mathbb{q}: 2 + \frac{1}{n} < p^2 < 3 \\}$$
+
+Since $\mathbb{Q}$ is dense in $\mathbb{R}$, no finite subcover of this collection can cover $E$. Hence $E$ is not compact.
+
+Note that $E = (-\sqrt{3}, -\sqrt{2}) \cup (\sqrt{2}, \sqrt{3}) \cup \mathbb{Q}$. By theorem 2.30, $E$ is open relative to $\mathbb{Q}$.
+
+
 
 ### 22. A metric space is called separable if it contains a countable dense subset. Show that $\mathbb{R}^k$ is separable. Hint: Consider the set of points which have only rational coordinates.
+
+We know that $\mathbb{Q}$ is dense in $\mathbb{R}$ (theorem 1.20) and $\mathbb{Q}$ is countable (theorem 2.13 corollary).
+
+Theorem 2.13 also gives us that $\mathbb{Q}^k$ is countable (take $A = \mathbb{Q}$ and $n=k$ and apply theorem 2.13).
+
+Now we want to show $\mathbb{Q}^k$ is dense in $\mathbb{R}^k$. 
+
+Let $\epsilon > 0$. Let $x \in \mathbb{R}^k$ where $x = (x_1, ..., x_k)$ for some $x_1, ..., x_k \in \mathbb{R}$. By theorem 1.20 there exists $q_1, ..., q_k \in \mathbb{Q}$ such that 
+
+$$x_i < q_i < x_i + \frac{\epsilon}{\sqrt{k}}, i = 1, ..., k$$
+
+Let $q = (q_1, ..., q_k) \in \mathbb{Q}^k$. Then 
+
+$$
+\begin{aligned}
+\lVert x - q \rVert 
+    &= \sqrt{\sum_{i=1}^k (x_i - q_i)} \\
+    &< \sqrt{k \frac{\epsilon^2}{k}} \\
+    &= \epsilon
+\end{aligned}
+$$
+
+Thus $x$ is either a limit point of $q$ or equals $q$. By definition $\mathbb{Q}^k$ is dense in $\mathbb{R}^k$.
+
+Hence we conclude $\mathbb{R}^k$ is separable.
+
 
 
 ### 23. A collection $\\{V_\alpha\\}$ of open subsets of $X$ is said to be a base for $X$ if the following is true: For every $x \in X$ and every open set $G \subset X$ such that $x \in G$, we have $x \in V_\alpha \subset G$ for some $\alpha$. In other words, every open set in $X$ is the union of a subcollection of $\\{V_\alpha\\}$. Prove that every separable metric space has a countable base. Hint: Take all neighborhoods with rational radius and center in some countable dense subset of $X$. 
 
+Let $X$ be a separable metric space. Then $X$ by definition has a countable dense subset which we denote $Y$.
 
-### 24. Let $X$ be a metric space in which every infinite subset has a limit point. Prove that $X$ is separable. Hint: $\delta > 0$, and pick $x_1 \in X$. Having chosen 
+Consider the collection of neighborhoods centered on elements of $Y$ with rational radius:
+
+$$\\{V_q(y): y \in Y, q \in \mathbb{Q}^+\\}$$
+
+Since $Y$ is countable and $\math{Q}$ is countable, this collection is countable by theorem 2.12.
+
+Let $x \in X$ and $x \in G$ for some open set $G \subseteq X$. Since $G$ is open, there exists $V_\delta(x) \subseteq G$ for some $\delta > 0$. 
+
+Let $r \in \mathbb{Q}$ such that $0 < r < \delta/2$. Since $Y$ is dense in $X$, there exists some $y in Y$ such that $d(x, y) < r$. 
+
+For any $p \in V_r(y)$, we have 
+
+$$
+\begin{aligned}
+d(x, p) 
+    &\leq d(x, y) + d(y, p) \\
+    &< r + r \\
+    &= 2r \\
+    &< \delta
+\end{aligned}
+$$
+
+Thus $p \in V_\delta(x) \subseteq G$. So $V_r(y) \subseteq V_\delta(x) \subseteq G$.
+
+Since $d(x, y) < r$, we have $x \in V_r(y)$. 
+
+Thus we have shown $x \in V_r(y) \subseteq G$, which establishes that the collection $\\{V_q(y): y \in Y, q \in \mathbb{Q}^+\\}$ is a countable base.
+
+
+
+### 24. Let $X$ be a metric space in which every infinite subset has a limit point. Prove that $X$ is separable. Hint: $\delta > 0$, and pick $x_1 \in X$. Having chosen $x_1, ..., x_j \in X$, choose $x_{j+1} \in X$, if possible, so that $d(x_i, x_{j+1}) \geq \delta$ for $i = 1, ..., j$. Show that this process must stop after a finite number of steps, and that $X$ can therefore be covered by finitely many neighborhoods of radius $\delta$. Take $\delta = 1/n, n = 1, 2, ...$, and consider the centers of the corresponding neighborhoods.
+
+Let $X$ be a metric space in which every infinite subset has a limit point. We want to show that $X$ is separable, i.e. $X$ has a countable dense subset.
+
+Let $\delta > 0$. Pick $x_1 \in X$, then $x_2 \in X$ such that $d(x_1, x_2) \geq \delta$, then $x_3 \in X$ such that $d(x_1, x_3) \geq \delta$ and $d(x_2, x_3) \geq \delta$. If this process continues forever, then we have generated an infinite sequence $x_1, x_2, ...$ that has no limit point. This contradicts our hypothesis, so this process has to stop after a finite number of steps. 
+
+If the process stops at $x_m$, then $d(p, q) < \delta$ for all $p, q \in X$. Every point of $X$ lies in some neighborhood $V_\delta(x_i), i = 1, ..., m$. Thus we conclude that $X$ can be covered by finitely many neighborhoods of radius $\delta$.
+
+Let $\delta = 1/n$ for each $n \in \mathbb{N}$. Then at each size, we select a finite number of center points, i.e. $x_1, ..., x_{m_n}, m_n \in \mathbb{N}$. The collection of center points
+
+$$E = \cup_{n \in \mathbb{N} \\{x_{1_n}, ..., x_{m_n} \\}$$ 
+
+is a countable union of finite sets, so it is countable by theorem 2.12.
+
+Next we want to show that $E$ is dense in $X$. Let $p \in X$. If $p \in E$ we are done. If $p \notin E$, we argue it is a limit point of $E$. Since $p \in X$, $p \in V_{1/n}(x)$ for some $x \in E$ and $n \in \mathbb{N}$. Then $x \in V_{1/n}(p)$ and $x \neq p$. Thus $E$ is dense in $X$.
+
+Hence $X$ is separable.
+
 
 
 ### 25. Prove that every compact metric space $K$ has a countable base, and that $K$ is therefore separable. Hint: For every positive integer $n$, there are finitely many neighborhoods of radius $1/n$ whose union covers $K$.
 
+Let $K$ be a compact metric space. Then every infinite subset of $K$ has a limit point by theorem 2.37. We can thus apply Exercise 24 and 23.
+
+
 
 ### 26. Let $X$ be a metric space in which every infinite subset has a limit point. Prove that $X$ is compact.
+
+Let $X$ be a metric space in which every infinite subset has a limit point. 
+
+By Exercise 24 $X$ is separable. By Exercise 23 $X$ has a countable base.
+
+Let $\\{G_\alpha\\}$ be an open cover of $X$. Since $X$ has a countable base, $X$ has a countable subcover $\\{G_n: n \in \mathbb{N}\\}$. 
+
+Assume towards contradiction that $X$ is not compact, i.e. no finite subcover of $\\{G_\alpha\\}$ exists. Then no finite subcollection of $\\{G_n\\}$ covers $X$. 
+
+For each $n \in \mathbb{N}$, $G_1 \cup ... \cup G_n$ does not cover $X$, so $(G_1 \cup ... \cup G_n)^c \neq \emptyset$. Denote this complement as $F_n$. Note that we have a nested sequence of closed sets, i.e. $F_{n+1} \subseteq F_n$. 
+
+Since $\\{G_n\\}$ covers $X$, 
+
+$$(\cup_{n \in \mathbb{N}} G_n)^c = \cap_{n \in \mathbb{N}} F^n = \emptyset$$
+
+Select a point $x_n$ from each $F_n$ and consider the set $E = \\{x_1, x_2, ... \\}$. 
+
+Suppose $E$ is finite. Then there is some point $x \in E$ such that $x = x_n$ for infinitely many n's. Since $\\{F_n\\}$ is nested, which means $x \in \cap_{n \in \mathbb{N}} F_n$, which contradicts the fact that $\cap_{n \in \mathbb{N}} F_n$ is empty. Thus $E$ is infinite. 
+
+By hypothesis $E$ has a limit point $x$. We want to show that $x \in \cap_{n \in \mathbb{N}} F_n$.
+
+Let $m \in \mathbb{N}$. Let $\delta > 0$. Since $x$ is a limit point $E$, $V_\delta(x)$ contains infinitely many points of $E$ by theorem 2.20. Then $x_n \in V_\delta(x)$ for some $n \geq m$, with $x_n \neq x$. (If this is not true, it would contradict the fact that $x$ is a limit point.) 
+
+Note that $x_n \in F_n \subseteq F_m$ (since $F_n$'s are nested). Then $V_\delta(x)$ contains a point in $F_m$ which is not equal to $x$. Thus $x$ is a limit point of $F_m$. Since $F_m$ is closed, $x \in F_m$. Thus $x \in \cap_{n \in \mathbb{N}} F_n$.
+
+However $\cap_{n \in \mathbb{N}} F_n$ is empty, which is a contradiction.
+
 
 
 ### 29. Prove that every open set in $\mathbb{R}$ is the union of an at most countable collection of disjoint segments. Hint: Use Exercise 22.
