@@ -42,7 +42,7 @@ Every infinite subset of a countable set $A$ is countable.
 
 
 ### 2.9 Definition
-Let $A$ and $\Sigma$ be sets, and suppose that with each element $\alpha$ of $A$ there is associated a subset of $\Sigma$ which we denote by $E_\alpha$.
+Let $A$ and $\Omega$ be sets, and suppose that with each element $\alpha$ of $A$ there is associated a subset of $\Omega$ which we denote by $E_\alpha$.
 
 
 ### 2.12 Theorem 
@@ -165,9 +165,6 @@ Let $E$ be a nonempty set of real numbers which is bounded above. Let $y = \sup 
 ### 2.30 Theorem 
 Suppose $Y \subset X$. A subset $E$ of $Y$ is open relative to $Y$ if and only if $E = Y \cap G$ for some open subset $G$ of $X$.
 
-Proof:
-
-
 
 
 # Compact Sets
@@ -240,7 +237,7 @@ $$K \subseteq V_{r_1}(q_1) \cup ... \cup V_{r_n}(q_n) = W$$
 
 where $r_i = d(p, q_i)$ for $i = 1, ..., n$.
 
-Consider 
+Consider the neighborhood
 
 $$V_{r_1}(p) \cap ... \cap V_{r_n}(p) = V_r(p)$$ 
 
@@ -457,8 +454,53 @@ Since $E$ is bounded, $E$ is a subset of a k-cell $I \subseteq \mathbb{R}^k$. By
 
 ### 2. A complex number $z$ is said to be algebraic if there are integers $a_0, ..., a_n$, not all zero, such that $a_0 z^n + a_1 z^{n-1} + ... + a_{n-1} z + a_n = 0$. Prove that the set of all algebraic numbers is countable. Hint: For every positive integer $N$ there are only finitely many equations with $n + |a_0| + |a_1| + ... + |a_n| = N$.
 
+For each $N \in \mathbb{N}$, let $P_N$ be the set of polynomials $a_0 z^n + a_1 z^{n-1} + ... + a_{n-1} z + a_n$ with integer coefficients, not all zero, such that $n + |a_0| + |a_1| + ... + |a_n| = N$. Since $n \leq N$ and each $|a_i| \leq N$, $P_N$ is finite.
 
-### 11. For $x, y \in \mathbb{R}$, define $d_1(x, y) = (x - y)^2$, $d_2(x, y) = \sqrt{|x-y|}$, $d_3(x, y) = |x^2 - y^2|$, $d_4(x, y) = |x - 2y|$, $d_5(x, y) = \frac{|x-y|}{1 + |x-y|}$.
+For each $p \in P_N$, let $R(p) = \\{z \in \mathbb{C} : p(z) = 0\\}$. Since $p$ is nonzero with degree at most $n$, $R(p)$ has at most $n$ elements.
+
+The set of algebraic numbers is
+
+$$S = \bigcup_{N=1}^{\infty} \bigcup_{p \in P_N} R(p).$$
+
+Each inner union is a finite union of finite sets, hence finite. So $S$ is at most countable by the corollary to Theorem 2.12. 
+
+Finally, every $k ∈ \mathbb{Z}$ is a root of $z − k = 0$, so $\mathbb{Z} \subseteq S$ and $S$ is infinite. Therefore $S$ is countable.
+
+
+
+### 11. For $x, y \in \mathbb{R}$, define $d_1(x, y) = (x - y)^2$, $d_2(x, y) = \sqrt{|x-y|}$, $d_3(x, y) = |x^2 - y^2|$, $d_4(x, y) = |x - 2y|$, $d_5(x, y) = \frac{|x-y|}{1 + |x-y|}$. Determine, for each of these, whether it is a metric or not.
+
+$d_1$ is not a metric because it does not satisfy the triangle inequality $d(x, y) \leq d(x, z) + d(z, y)$. Consider $x = 3, y = 0$. $d_1(3, 0) = 9$ and $d_1(3, 1) + d_1(1, 0) = 4 + 1 = 5$. 
+
+$d_2$ is a metric. 
+
+(1) $\sqrt{|x - y|} > 0$ if $x \neq y$ and $\sqrt{|x - x|} = 0$.
+
+(2) $d_2$ is symmetric.
+
+(3) We have $|x - y| \leq |x - z| + |z - y|$, thus 
+
+$$\sqrt{|x - y|} \leq \sqrt{|x - z| + |z - y|} \leq \sqrt{|x - z|} + \sqrt{|z - y|}$$
+
+so the triangle inequality is satisfied.
+
+$d_3$ is not a metric. Consider $x = 1$ and $y = -1$ but $d_3(x, y) = 0$.
+
+$d_4$ is not a metric, because $|x - 2x| \neq 0$ in general.
+
+$d_5$ is a metric. 
+
+(1) $\frac{|x-y|}{1 + |x-y|} > 0$ if $x \neq y$ and $\frac{|x-x|}{1 + |x-x|} = 0$.
+
+(2) $d_5$ is symmetric.
+
+(3) Let $f(t) = \frac{t}{1 + t} = 1 - \frac{1}{1 + t}$. Then $f$ is an increasing function.
+
+Let $a = |x-y|, b = |x-z|, c = |z-y|$. Then $a \leq b + c$, so $f(a) \leq f(b+c)$. We have
+
+$$f(b+c) = \frac{b+c}{1+b+c} = \frac{b}{1+b+c} + \frac{c}{1+b+c} \leq \frac{b}{1+b} + \frac{c}{1+c} = f(b) + f(c)$$
+
+Thus $f(a) \leq f(b) + f(c)$. The triangle inequality $d_5(x, y) \leq d_5(x, z) + d_5(z, y)$ is satisfied.
 
 
 
@@ -613,3 +655,36 @@ However $\cap_{n \in \mathbb{N}} F_n$ is empty, which is a contradiction.
 
 ### 29. Prove that every open set in $\mathbb{R}$ is the union of an at most countable collection of disjoint segments. Hint: Use Exercise 22.
 
+Let $E \subseteq \mathbb{R}$ be an open set. Let $x \in E$.
+
+Define 
+
+$$a_x = \inf \\{a: (a, x] \subseteq E\\}$$
+
+$$b_x = \sup \\{b: [x, b) \subseteq E\\}$$
+
+Let $I_x = (a_x, b_x)$. 
+
+Since $E$ is open, there is some neighborhood $V_\delta(x) \subseteq E$, so $I_x$ is not empty.
+
+Let $y \in I_x$. Then $a_x < y < b_x$. Suppose $y \geq x$. Since $y$ is not the sup, there is some $b > y$ with $[x, b) \subseteq E$. The case for $y < x$ is symmetrical. Thus $y \in E$.
+
+Then $I_x \subseteq E$ and since $x$ was arbitrary, $\cup_x I_x \subseteq E$.
+
+Let $y \in E$. Then there is some neighborhood $(y-\delta, y+\delta) \subseteq E$, so $(y-\delta, y+\delta) \subseteq I_y$, and $y \in \cup_x I_x$.
+
+Thus $E = \cup_x I_x$, i.e. $E$ is a union of segments.
+
+Next we want to show that the segments are either equal or disjoint. Suppose $x, y \in E$. Consider the segments $I_x$ and $I_y$. 
+
+We claim that if $J$ is a segment with $x \in J \subseteq E$, then $J \subseteq I_x$. Let $J = (c, d)$ with $x \in J \subseteq E$. Then $(c, x] \subseteq E$ and $a_x < c$. Similarly, $[x, d) \subseteq E$ and $d < b_x$. This $J \subseteq I_x$.
+
+Suppose $I_x$ and $I_y$ share a point $p$. Consider $J = I_x \cup I_y$. Then $J = (\min\\{a_x, a_y\\}, \max\\{b_x, b_y\\})$ and $J$ is a segment. Since $x, y \in J$, we have $J \subseteq I_x$ and $J \subseteq I_y$. Thus $I_x = I_y$.
+
+We have shown that $E = \cup_x I_x$ where the segments $I_x$ are disjoint. 
+
+Exercise 22 states that $\mathbb{R}$ is separable and $\mathbb{Q}$ is a countable dense subset. Let $S = \\{I_x: x \in E\\}$ be the set of distinct segments, and pairwise disjoint.
+
+For each disjoint $I_x \in S$, choose a rational number $r \in I_x$. We have defined a map $S \to \mathbb{Q}$.
+
+Suppose $I, I' \in S$, and $f(I) = f(I') = r$. Then $r \in I$ and $r \in I'$. Then $I = I'$ (from the previous step). Thus $f$ is injective. Therefore $S$ is at most countable.
